@@ -76,6 +76,8 @@ All required NuGet packages should download automatically when you open and buil
 ## 💥 Final Words
 <p align="center">
   <img src="imagez.png" alt="Brawlhalla ELO Generator console preview" width="650">
-Break the rank.  
+    <br>
+  <em>Break the rank.  
 Happy queueing.  
-GGs only.
+GGs only.</em>
+</p>
